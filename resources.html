@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educational Resources — Aryan Mishra</title>
+  <meta name="description" content="Curated biology, life sciences, biophysics, and bioinformatics study notes, databases, and open learning tools for students.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B4332'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='Georgia,serif' font-size='28' font-weight='700'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Aryan <span>Mishra</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Articles</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="interviews.html">Interviews</a></li>
+          <li><a href="resources.html" class="active">Resources</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container reveal">
+        <span class="eyebrow">Open Learning</span>
+        <h1>Educational Resources</h1>
+        <p>Curated study notes, life science references, bioinformatics databases, and practical tools for students and self-learners.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="controls-bar">
+          <input type="search" id="resource-search" class="search-input" placeholder="Search notes, tools, or subjects..." aria-label="Search educational resources">
+          <div class="filter-pills" id="resource-filters" role="group" aria-label="Resource categories">
+            <button class="pill active" type="button" data-filter="all">All</button>
+            <button class="pill" type="button" data-filter="notes">Study Notes</button>
+            <button class="pill" type="button" data-filter="biology">Life Sciences</button>
+            <button class="pill" type="button" data-filter="biophysics">Biophysics &amp; Bioinformatics</button>
+            <button class="pill" type="button" data-filter="tools">Research Tools</button>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card resource-card reveal" data-category="tools,biophysics">
+            <div class="card-body">
+              <span class="tag">Research Tool</span>
+              <h2 class="card-title">NCBI Suite (BLAST, PubMed, GenBank)</h2>
+              <p class="card-excerpt">Essential public portal for nucleotide/protein sequence alignment, biomedical literature searches, and annotated genetic records.</p>
+              <div class="card-footer">
+                <span>Free Database</span>
+                <a href="https://www.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">Visit NCBI ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card resource-card reveal" data-category="tools,biophysics">
+            <div class="card-body">
+              <span class="tag">Research Tool</span>
+              <h2 class="card-title">RCSB Protein Data Bank (PDB)</h2>
+              <p class="card-excerpt">Global open-access archive of experimentally determined 3D structures of proteins, nucleic acids, and complex assemblies.</p>
+              <div class="card-footer">
+                <span>Structural Biology</span>
+                <a href="https://www.rcsb.org/" target="_blank" rel="noopener">Visit RCSB PDB ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card resource-card reveal" data-category="tools,biophysics">
+            <div class="card-body">
+              <span class="tag">Software</span>
+              <h2 class="card-title">PyMOL &amp; RStudio Ecosystem</h2>
+              <p class="card-excerpt">Core tools for 3D molecular visualization (PyMOL) and reproducible statistical plotting and data wrangling in R (<code>ggplot2</code>, <code>dplyr</code>, <code>tidyr</code>).</p>
+              <div class="card-footer">
+                <span>Open Source / Academic</span>
+                <a href="https://posit.co/download/rstudio-desktop/" target="_blank" rel="noopener">RStudio ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card resource-card reveal" data-category="biology,notes">
+            <div class="card-body">
+              <div class="meta">
+                <span class="tag">Study Notes</span>
+                <span class="sample-badge">Add PDF Link</span>
+              </div>
+              <h2 class="card-title">Molecular Biology &amp; Genetics Essentials</h2>
+              <p class="card-excerpt">Structured notes covering DNA replication, transcription, PCR principles, and agarose gel electrophoresis for B.Sc. and M.Sc. exams.</p>
+              <div class="card-footer">
+                <span>Study Guide</span>
+                <a href="contact.html">Request Notes &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card resource-card reveal" data-category="biophysics,notes">
+            <div class="card-body">
+              <div class="meta">
+                <span class="tag">Biophysics</span>
+                <span class="sample-badge">Add PDF Link</span>
+              </div>
+              <h2 class="card-title">Spectroscopy &amp; Ligand-Binding Primer</h2>
+              <p class="card-excerpt">Beginner-friendly explanations of UV-Vis absorption, fluorescence quenching, Beer-Lambert law, and protein–drug interaction curves.</p>
+              <div class="card-footer">
+                <span>Study Guide</span>
+                <a href="contact.html">Request Notes &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card resource-card reveal" data-category="biology,tools">
+            <div class="card-body">
+              <span class="tag">Student Learning</span>
+              <h2 class="card-title">NPTEL &amp; Open Biology Courses</h2>
+              <p class="card-excerpt">Free university-level lectures from IITs and IISc covering biochemistry, biophysics, bioinformatics, and cancer biology—ideal for CSIR NET preparation.</p>
+              <div class="card-footer">
+                <span>Free Courses</span>
+                <a href="https://nptel.ac.in/" target="_blank" rel="noopener">Explore NPTEL ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="resource-empty" class="empty-state">
+          No resources matched your query. Try clearing the search box or choosing "All".
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Aryan Mishra.</span>
+        <span><a href="index.html">Home</a> · <a href="research.html">Research</a> · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

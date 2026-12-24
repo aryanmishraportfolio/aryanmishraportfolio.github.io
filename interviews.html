@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interviews — Aryan Mishra</title>
+  <meta name="description" content="In-depth written, audio, and video interviews with scientists, researchers, environmental activists, and educators conducted by Aryan Mishra.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B4332'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='Georgia,serif' font-size='28' font-weight='700'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Aryan <span>Mishra</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Articles</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="interviews.html" class="active">Interviews</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container reveal">
+        <span class="eyebrow">Conversations</span>
+        <h1>Interviews</h1>
+        <p>Long-form dialogues with scientists, researchers, environmental defenders, and educators across written, audio, and video formats.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="controls-bar">
+          <input type="search" id="interview-search" class="search-input" placeholder="Search interviews by guest or topic..." aria-label="Search interviews">
+          <div class="filter-pills" id="interview-filters" role="group" aria-label="Interview categories">
+            <button class="pill active" type="button" data-filter="all">All Guests</button>
+            <button class="pill" type="button" data-filter="scientists">Scientists</button>
+            <button class="pill" type="button" data-filter="activists">Environmental Activists</button>
+            <button class="pill" type="button" data-filter="educators">Educators</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- Featured Interview -->
+          <article class="card interview-card reveal" data-category="scientists">
+            <div class="card-media">
+              <img src="images/jonathan-shanklin.jpg" data-placeholder="images/jonathan-shanklin.jpg" alt="Jonathan Shanklin, British Antarctic Survey">
+            </div>
+            <div class="card-body">
+              <div class="meta">
+                <span class="tag">Scientist</span>
+                <span>January 13, 2026</span>
+                <span>· Written</span>
+              </div>
+              <h2 class="card-title">Jonathan Shanklin: The Discovery of the Antarctic Ozone Hole</h2>
+              <p class="card-excerpt">
+                Emeritus Fellow at the British Antarctic Survey discusses measuring stratospheric ozone with the Dobson Spectrophotometer at Halley Research Station, the Montreal Protocol, and global environmental crises.
+              </p>
+              <div class="card-footer">
+                <span>Full Q&amp;A + Biography</span>
+                <button class="btn-link reader-trigger" type="button"
+                  data-title="In Conversation with Jonathan Shanklin: Discovering the Antarctic Ozone Hole"
+                  data-meta="Scientist Interview · Conducted January 13, 2026 · Written Format"
+                  data-body="About the Interviewee: Jonathan Shanklin is an Emeritus Fellow at the British Antarctic Survey (BAS) and co-discoverer of the Antarctic ozone hole (1985) using long-term Dobson Ozone Spectrophotometer records at Halley Research Station.||Q1: [Paste your first question here]||Jonathan Shanklin: [Paste his verified response here.]||Q2: [Paste your second question here]||Jonathan Shanklin: [Paste his verified response here.]">Read Interview &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SAMPLE INTERVIEW 2 -->
+          <article class="card interview-card reveal" data-category="activists">
+            <div class="card-media">
+              <img src="images/environment-interview.jpg" data-placeholder="images/environment-interview.jpg" alt="Environmental conservation landscape">
+            </div>
+            <div class="card-body">
+              <div class="meta">
+                <span class="tag">Environmental Activist</span>
+                <span class="sample-badge">Sample</span>
+              </div>
+              <h2 class="card-title">Defending Groundwater &amp; River Ecosystems: Voices from the Frontline</h2>
+              <p class="card-excerpt">
+                A placeholder slot ready for your upcoming written, audio, or video interviews with environmental campaigners and community leaders.
+              </p>
+              <div class="card-footer">
+                <span>Written / Audio / Video</span>
+                <button class="btn-link reader-trigger" type="button"
+                  data-title="Defending Groundwater & River Ecosystems (Sample Interview)"
+                  data-meta="Environmental Activist · Sample Template"
+                  data-body="Paste your interviewee's biography, questions, and verified answers here once published. You can also embed YouTube videos or audio recordings on this page.">Preview &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SAMPLE INTERVIEW 3 -->
+          <article class="card interview-card reveal" data-category="educators,scientists">
+            <div class="card-media">
+              <img src="images/educator-interview.jpg" data-placeholder="images/educator-interview.jpg" alt="Science classroom and laboratory bench">
+            </div>
+            <div class="card-body">
+              <div class="meta">
+                <span class="tag">Educator</span>
+                <span class="sample-badge">Sample</span>
+              </div>
+              <h2 class="card-title">Rethinking Experimental Science Education in Indian Universities</h2>
+              <p class="card-excerpt">
+                A placeholder card showing how educator and mentor conversations appear on your archive. Replace with your own published interview.
+              </p>
+              <div class="card-footer">
+                <span>Written / Video</span>
+                <button class="btn-link reader-trigger" type="button"
+                  data-title="Rethinking Experimental Science Education (Sample Interview)"
+                  data-meta="Educator · Sample Template"
+                  data-body="Replace this sample entry with your completed interview transcript or video link.">Preview &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div id="interview-empty" class="empty-state">
+          No interviews matched your filter. Try selecting "All Guests".
+        </div>
+
+        <div class="callout" style="margin-top: 2.5rem;">
+          <strong>Nominate a Guest or Request an Interview:</strong> Are you a scientist, educator, or environmental researcher interested in a conversation? <a href="contact.html">Reach out via the contact page</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Built-in Interview Reader Modal -->
+  <div class="reader-modal" id="reader-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="reader-title">
+    <div class="reader-sheet">
+      <button class="reader-close" id="reader-close" type="button" aria-label="Close interview">&times;</button>
+      <p class="meta" id="reader-meta" style="margin-bottom: 0.75rem;"></p>
+      <h2 id="reader-title"></h2>
+      <div class="prose" id="reader-body" style="margin-top: 1.25rem;"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Aryan Mishra.</span>
+        <span><a href="index.html">Home</a> · <a href="blog.html">Articles</a> · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

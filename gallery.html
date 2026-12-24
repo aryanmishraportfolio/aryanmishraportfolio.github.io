@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography &amp; Gallery — Aryan Mishra</title>
+  <meta name="description" content="Nature photography, wildlife, travel, educational field experiences, and laboratory photographs by Aryan Mishra.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B4332'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='Georgia,serif' font-size='28' font-weight='700'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Aryan <span>Mishra</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Articles</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="interviews.html">Interviews</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container reveal">
+        <span class="eyebrow">Visual Fieldbook</span>
+        <h1>Photography &amp; Gallery</h1>
+        <p>Moments observed in nature, wildlife, travel, academic campuses, and the research laboratory. Click any photograph to enlarge.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="controls-bar">
+          <div class="filter-pills" id="gallery-filters" role="group" aria-label="Gallery categories">
+            <button class="pill active" type="button" data-filter="all">All</button>
+            <button class="pill" type="button" data-filter="nature">Nature</button>
+            <button class="pill" type="button" data-filter="wildlife">Wildlife</button>
+            <button class="pill" type="button" data-filter="travel">Travel &amp; Education</button>
+            <button class="pill" type="button" data-filter="laboratory">Research &amp; Lab</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal" data-category="nature" data-title="Morning Light Over the Ridge" data-caption="Sample Nature entry — replace with your own photograph and location details.">
+            <img src="images/gallery-nature-1.jpg" data-placeholder="images/gallery-nature-1.jpg" alt="Nature landscape">
+            <figcaption class="gallery-caption">
+              <span class="tag">Nature</span> <span class="sample-badge">Sample</span>
+              <h3>Morning Light Over the Ridge</h3>
+              <p>Click to inspect full frame.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="wildlife" data-title="Urban Avian Ecology" data-caption="Sample Wildlife entry — replace with your own bird or wildlife photograph.">
+            <img src="images/gallery-wildlife-1.jpg" data-placeholder="images/gallery-wildlife-1.jpg" alt="Wildlife photograph">
+            <figcaption class="gallery-caption">
+              <span class="tag">Wildlife</span> <span class="sample-badge">Sample</span>
+              <h3>Urban Avian Ecology</h3>
+              <p>Documenting local biodiversity.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="laboratory" data-title="Molecular Biology Bench" data-caption="Sample Lab entry — replace with your own laboratory equipment or gel documentation photo.">
+            <img src="images/gallery-lab-1.jpg" data-placeholder="images/gallery-lab-1.jpg" alt="Molecular biology laboratory">
+            <figcaption class="gallery-caption">
+              <span class="tag">Research &amp; Lab</span> <span class="sample-badge">Sample</span>
+              <h3>Molecular Biology Bench</h3>
+              <p>DNA analysis and spectroscopic setups.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="travel" data-title="Academic Journeys" data-caption="Sample Travel & Education entry — replace with academic conference, field visit, or campus photos.">
+            <img src="images/gallery-travel-1.jpg" data-placeholder="images/gallery-travel-1.jpg" alt="Academic campus architecture">
+            <figcaption class="gallery-caption">
+              <span class="tag">Travel &amp; Education</span> <span class="sample-badge">Sample</span>
+              <h3>Academic Journeys</h3>
+              <p>Seminars, libraries, and fieldwork.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="laboratory" data-title="Structural Rendering in PyMOL" data-caption="Sample Computational Lab entry — export a crisp screenshot from PyMOL and save as images/gallery-lab-2.jpg.">
+            <img src="images/gallery-lab-2.jpg" data-placeholder="images/gallery-lab-2.jpg" alt="PyMOL protein structure rendering">
+            <figcaption class="gallery-caption">
+              <span class="tag">Research &amp; Lab</span> <span class="sample-badge">Sample</span>
+              <h3>Structural Rendering in PyMOL</h3>
+              <p>Visualizing biomolecular surfaces.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="nature" data-title="Monsoon Botanical Study" data-caption="Sample Nature entry — replace with flora or macro nature photography.">
+            <img src="images/gallery-nature-2.jpg" data-placeholder="images/gallery-nature-2.jpg" alt="Botanical leaves in rain">
+            <figcaption class="gallery-caption">
+              <span class="tag">Nature</span> <span class="sample-badge">Sample</span>
+              <h3>Monsoon Botanical Study</h3>
+              <p>Patterns in plant morphology.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div id="gallery-empty" class="empty-state">No photographs in this category yet.</div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Enlarged photograph">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photograph">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <h3 id="lightbox-title" style="color: #FAF9F6;"></h3>
+      <p id="lightbox-desc" style="color: #D2D6D9;"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Aryan Mishra.</span>
+        <span><a href="index.html">Home</a> · <a href="blog.html">Articles</a> · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

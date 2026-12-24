@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Aryan Mishra</title>
+  <meta name="description" content="Contact Aryan Mishra for research collaborations, scientist interviews, science writing inquiries, and academic discussions.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B4332'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='Georgia,serif' font-size='28' font-weight='700'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Aryan <span>Mishra</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Articles</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="interviews.html">Interviews</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container reveal">
+        <span class="eyebrow">Correspondence</span>
+        <h1>Contact &amp; Collaborations</h1>
+        <p>I welcome inquiries regarding research internships, science communication, interview participation, and educational collaboration.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="form-card reveal">
+          <h2>Send a Message</h2>
+          <!-- Replace YOUR_FORM_ID with your free Formspree ID later; until then it opens the visitor's email app -->
+          <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input class="form-control" type="text" id="name" name="name" required placeholder="Dr. Jane Doe / Student Name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input class="form-control" type="email" id="email" name="email" required placeholder="name@institution.edu">
+            </div>
+            <div class="form-group">
+              <label for="topic">Purpose of Inquiry</label>
+              <select class="form-control" id="topic" name="topic">
+                <option value="Interview Request">Interview Request / Media</option>
+                <option value="Research Collaboration">Research / Academic Collaboration</option>
+                <option value="Science Writing">Science Communication &amp; Writing</option>
+                <option value="Student Question">Student Resource / General Question</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea class="form-control" id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="reveal">
+          <h2>Direct Channels</h2>
+          <p>For formal academic correspondence, internship discussions, or interview scheduling, email is the fastest way to reach me.</p>
+
+          <div class="card" style="margin-bottom: 1.25rem;">
+            <div class="card-body">
+              <h3>Email</h3>
+              <p style="margin: 0;"><a href="mailto:aryan6392581329@gmail.com">aryan6392581329@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom: 1.25rem;">
+            <div class="card-body">
+              <h3>Profiles &amp; Publications</h3>
+              <ul style="margin: 0;">
+                <li><a href="https://www.linkedin.com/in/aryan-mishra-284728336/" target="_blank" rel="noopener">LinkedIn Profile ↗</a></li>
+                <li><a href="https://medium.com/@aryan6392581329" target="_blank" rel="noopener">Medium Science &amp; Climate Blog ↗</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>For Interviewees:</strong> Interviews can be conducted asynchronously by email, or via recorded audio/video at your convenience. Questions are always shared in advance, and drafts are reviewed for scientific accuracy prior to publication.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Aryan Mishra.</span>
+        <span><a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="research.html">Research</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
